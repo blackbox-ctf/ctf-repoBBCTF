@@ -7,3 +7,8 @@ def greet(user):
 
 if __name__ == "__main__":
     greet("Guest")
+
+def list_destinations():
+    destinations = ["Paris", "Tokyo", "Bali", "New York"]
+    for d in destinations:
+        print(f"  - {d}")
